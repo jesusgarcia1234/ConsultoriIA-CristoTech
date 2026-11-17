@@ -76,11 +76,11 @@ Antes de empezar, nos gustaría conocer algunos datos que todavía no nos han pr
 | Información | ¿Por qué queremos saberlo? |
 |---|---|
 | Número de ordenadores | Para saber cuántos equipos utilizan. |
-| Sistemas operativos | Para conocer con qué sistemas trabajan. |
-| Programas utilizados | Para saber qué aplicaciones necesitan los empleados. |
+| Sistemas operativos | Para conocer con qué sistemas trabajan (realmente no nos hace falta). |
+| Programas utilizados | Para saber qué aplicaciones necesitan los empleados (para poder gestionarla de forma centralizada). |
 | Organización de la red | Para entender cómo están conectados los equipos. |
 | Información del NAS | Para saber qué archivos guardan, quién puede acceder y si hacen copias de seguridad. |
-| Servicios en la nube | Para conocer qué servicios utilizan y para qué. |
+| Servicios en la nube | Para conocer qué servicios utilizan y para qué (podemos adaptarlo a uno automatizado). |
 | Problemas habituales | Para saber si tienen fallos de conexión, equipos lentos u otros problemas. |
 | Crecimiento de la empresa | Para saber si tienen pensado contratar más empleados o ampliar sus instalaciones. |
 
@@ -127,4 +127,52 @@ Con los datos que tenemos actualmente no podemos saber si su infraestructura est
 
 
 
-# http://172.30.18.13:27016/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
